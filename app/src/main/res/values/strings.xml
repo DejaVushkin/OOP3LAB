@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Maze Game</string>
+    <string name="win_message">Congratulations! You escaped the maze!</string>
+    <string name="move_up">UP</string>
+    <string name="move_down">DOWN</string>
+    <string name="move_left">LEFT</string>
+    <string name="move_right">RIGHT</string>
+</resources>

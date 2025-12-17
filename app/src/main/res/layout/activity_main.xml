@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/mazeTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:textSize="22sp"
+        android:text="Завантаження..."
+        android:layout_marginBottom="20dp"/>
+
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="3">
+
+        <View android:layout_width="60dp" android:layout_height="60dp"/>
+        <Button android:id="@+id/btnUp" android:text="↑" />
+        <View android:layout_width="60dp" android:layout_height="60dp"/>
+
+        <Button android:id="@+id/btnLeft" android:text="←" />
+        <Button android:id="@+id/btnDown" android:text="↓" />
+        <Button android:id="@+id/btnRight" android:text="→" />
+    </GridLayout>
+</LinearLayout>
