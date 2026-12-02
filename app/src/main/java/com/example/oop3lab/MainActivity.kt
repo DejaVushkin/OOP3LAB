@@ -5,7 +5,7 @@ import android.util.Log
 import android.widget.Button
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
-// Цей імпорт фіксує помилку "Unresolved reference 'R'"
+reference 'R'"
 import com.example.oop3lab.R
 
 class MainActivity : AppCompatActivity() {
@@ -13,8 +13,7 @@ class MainActivity : AppCompatActivity() {
     private var px = 1
     private var py = 1
 
-    // Приклад простого лабіринту (можете замінити на свій)
-    private val maze = arrayOf(
+        private val maze = arrayOf(
         "##########",
         "#P......##",
         "#.######.#",
@@ -30,8 +29,7 @@ class MainActivity : AppCompatActivity() {
 
         updateDisplay()
 
-        // Налаштування кнопок відповідно до вашого XML
-        findViewById<Button>(R.id.btnUp).setOnClickListener { move(-1, 0) }
+                findViewById<Button>(R.id.btnUp).setOnClickListener { move(-1, 0) }
         findViewById<Button>(R.id.btnDown).setOnClickListener { move(1, 0) }
         findViewById<Button>(R.id.btnLeft).setOnClickListener { move(0, -1) }
         findViewById<Button>(R.id.btnRight).setOnClickListener { move(0, 1) }
@@ -53,8 +51,6 @@ class MainActivity : AppCompatActivity() {
     private fun move(dx: Int, dy: Int) {
         val newX = px + dx
         val newY = py + dy
-
-        // Проста перевірка зіткнення зі стіною '#'
         if (newX in maze.indices && newY in maze[0].indices && maze[newX][newY] != '#') {
             px = newX
             py = newY
